@@ -1,0 +1,343 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local ScreenGui = Instance.new("ScreenGui")
+local TextButton = Instance.new("TextButton")
+local ScreenGui_2 = Instance.new("ScreenGui")
+
+--Properties:
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+ScreenGui.ResetOnSpawn = false
+
+TextButton.Parent = ScreenGui
+TextButton.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.BorderSizePixel = 0
+TextButton.ClipsDescendants = true
+TextButton.Position = UDim2.new(0, -50, 0, -90)
+TextButton.Size = UDim2.new(100000, 100000, 100000, 100000)
+TextButton.Font = Enum.Font.SourceSans
+TextButton.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.TextSize = 14.000
+
+ScreenGui_2.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui_2.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+-- Scripts:
+
+local function RMJQJA_fake_script() -- TextButton.LocalScript 
+	local script = Instance.new('LocalScript', TextButton)
+
+	local button = script.Parent
+	
+	while true do
+		-- Становится черным
+		button.BackgroundColor3 = Color3.new(0, 0, 0)
+		button.TextColor3 = Color3.new(1, 1, 1)
+		wait(0) -- Пауза 0.5 секунды
+	
+		-- Становится белым
+		button.BackgroundColor3 = Color3.new(1, 1, 1)
+		button.TextColor3 = Color3.new(0, 0, 0)
+		wait(0)
+	end
+end
+coroutine.wrap(RMJQJA_fake_script)()
+local function JSAPCT_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(JSAPCT_fake_script)()
+local function LZQIYOV_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(LZQIYOV_fake_script)()
+local function LPFIB_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(LPFIB_fake_script)()
+local function MNJA_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(MNJA_fake_script)()
+local function KVRQIMT_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(KVRQIMT_fake_script)()
+local function DTLOY_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(DTLOY_fake_script)()
+local function UWWVMP_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(UWWVMP_fake_script)()
+local function ECHJAJZ_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(ECHJAJZ_fake_script)()
+local function UQSKKJ_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(UQSKKJ_fake_script)()
+local function UEXJWUC_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(UEXJWUC_fake_script)()
+local function ETVZGSQ_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(ETVZGSQ_fake_script)()
+local function ELGSW_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(ELGSW_fake_script)()
+local function BMPV_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(BMPV_fake_script)()
+local function LLONLKQ_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(LLONLKQ_fake_script)()
+local function QHQQFJ_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(QHQQFJ_fake_script)()
+local function LUHS_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(LUHS_fake_script)()
+local function JGQSE_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(JGQSE_fake_script)()
+local function MODWFOH_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(MODWFOH_fake_script)()
+local function JSDKD_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(JSDKD_fake_script)()
+local function QDCBOED_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(QDCBOED_fake_script)()
+local function AXSZDO_fake_script() -- ScreenGui_2.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui_2)
+
+	-- LocalScript в StarterGui
+	while true do
+		local x = 0
+		for i = 1, 1000000 do
+			x = x + math.sin(i) * math.cos(i) * math.sqrt(i)
+		end
+		task.wait() -- необязательно, но без wait может вылететь ошибка
+	end
+	
+end
+coroutine.wrap(AXSZDO_fake_script)()
